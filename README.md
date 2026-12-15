@@ -70,7 +70,7 @@ This example shows text analysis of the sentence "Je suis aller chez mon mère" 
 ![GUI TextInputResults](screenshots/text_input_resultsinfo.png)
 
 #### Read-Aloud Practice (Lecture à voix haute)
-This screenshot shows the read-aloud practice mode. The learner picks a practice sentence, can hear it with "🔊 Écouter la phrase", then records themselves with "🎙️ Enregistrer" (or uploads a .wav file) and clicks "Vérifier". The app transcribes the recording with Whisper and compares it word by word with the sentence, marking which words it recognized. This checks what was said, not a pronunciation score.
+The read-aloud practice section is on the same page, below the grammar analyzer, and works on its own: you don't need to click Analyser first. This screenshot shows the read-aloud practice mode. The learner picks a practice sentence, can hear it with "🔊 Écouter la phrase", then records themselves with "🎙️ Enregistrer" (or uploads a .wav file) and clicks "Vérifier". The app transcribes the recording with Whisper and compares it word by word with the sentence, marking which words it recognized. This checks what was said, not a pronunciation score.
 
 ![Read-aloud practice](screenshots/read_aloud_practice.png)
 
