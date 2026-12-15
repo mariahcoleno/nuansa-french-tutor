@@ -1,12 +1,12 @@
 ## Nuansa — AI-Powered French Tutor | End-to-End AI Product Development Case Study
 
-[🎥 Watch the demo here](https://drive.google.com/file/d/1Pg62pcAmxF_dRQyI7ZhqZzax-O6a576N/view?usp=sharing)
-
 Nuansa is an independent AI product-development initiative focused on building practical AI applications. Its first product, an AI-powered French Tutor, demonstrates end-to-end AI product leadership, including speech recognition, NLP, and text-to-speech integration.
 
 As the project lead, I defined the product vision and requirements, directed the AI system architecture, defined the testing approach, and coordinated AI-assisted development workflows to deliver a working AI application that runs locally.
 
 The French Tutor gives explainable feedback on written and spoken French by combining speech recognition (Whisper), spelling and grammar checking (pyenchant, LanguageTool, and custom rules), and text-to-speech (gTTS).
+
+It is built for intermediate learners stuck on the "intermediate plateau": they know the basics but keep making the same grammar mistakes and need practice speaking. Nuansa explains each correction in French and has learners practice by reading sentences aloud.
 
 ### Features
 - Gender-Aware Grammar Feedback: Corrects grammar based on the speaker's gender (e.g., "je suis allé" vs. "je suis allée", "content" vs. "contente") and explains each correction in French.
@@ -33,7 +33,7 @@ The French Tutor gives explainable feedback on written and spoken French by comb
 ### Technical Leadership
 As project lead, I was responsible for:
 - Defining the product vision and user experience.
-- Designing the overall AI system architecture.
+- Directing the overall AI system architecture.
 - Establishing product requirements and technical priorities.
 - Defining what correct output looks like for grammar corrections and their French explanations, and turning it into automated tests.
 - Coordinating AI-assisted engineering workflows using Claude, Gemini, ChatGPT, and Grok to accelerate prototyping, debugging, documentation, and iterative product development.
