@@ -54,11 +54,6 @@ This screenshot shows the main interface of Nuansa’s AI-powered French Tutor i
 
 ![GUI MainInterfaceInitial](screenshots/main_interface_initial.png)
 
-#### Read-Aloud Practice (Lecture à voix haute)
-This screenshot shows the read-aloud practice mode. The learner picks a practice sentence, can hear it with "🔊 Écouter la phrase", then records themselves with "🎙️ Enregistrer" (or uploads a .wav file) and clicks "Vérifier". The app transcribes the recording with Whisper and compares it word by word with the sentence, marking which words it recognized. This checks what was said, not a pronunciation score.
-
-![Read-aloud practice](screenshots/read_aloud_practice.png)
-
 #### Feedback Interface (Results Display) 
 After the user clicks the "Analyser" button, this section displays and dynamically extends the main interface to present the analysis results. It provides comprehensive feedback for both text input and uploaded audio files.
 
@@ -73,6 +68,11 @@ This example shows text analysis of the sentence "Je suis aller chez mon mère" 
 - French Explanations: Provides detailed explanations in French for each grammatical correction.
 
 ![GUI TextInputResults](screenshots/text_input_resultsinfo.png)
+
+#### Read-Aloud Practice (Lecture à voix haute)
+This screenshot shows the read-aloud practice mode. The learner picks a practice sentence, can hear it with "🔊 Écouter la phrase", then records themselves with "🎙️ Enregistrer" (or uploads a .wav file) and clicks "Vérifier". The app transcribes the recording with Whisper and compares it word by word with the sentence, marking which words it recognized. This checks what was said, not a pronunciation score.
+
+![Read-aloud practice](screenshots/read_aloud_practice.png)
 
 ## System Architecture
 ```
