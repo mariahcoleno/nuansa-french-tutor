@@ -57,7 +57,7 @@ This screenshot shows the main interface of Nuansa’s AI-powered French Tutor i
 #### Main Interface (Populated with Input)
 This screenshot shows the main interface of Nuansa's AI-driven French Tutor with user input, illustrating the app's readiness for analysis.
 
-![GUI MainInterfacePopulated](screenshots/main_interface_populated.png)
+![Read-aloud practice](screenshots/read_aloud_practice.png)
 
 #### Feedback Interface (Results Display) 
 After the user clicks the "Analyser" button, this section displays and dynamically extends the main interface to present the analysis results. It provides comprehensive feedback for both text input and uploaded audio files.
@@ -72,7 +72,7 @@ This example shows text analysis of the sentence "Je suis aller chez mon mère" 
 - Grammar Corrections: Detects errors such as incorrect past participle agreement ("aller" should be "allée" for feminine gender) and incorrect determiner agreement ("mon mère" should be "ma mère"), providing the corrected sentence.
 - French Explanations: Provides detailed explanations in French for each grammatical correction.
 
-![GUI TextInputResults](screenshots/text_input_results.png)
+![GUI TextInputResults](screenshots/text_input_resultsinfo.png)
 
 ## System Architecture
 ```
